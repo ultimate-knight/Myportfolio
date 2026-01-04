@@ -565,12 +565,6 @@ h1,h2,h3,h4,h5,h6,p,span,li {
     left: 50px;
 }
 
-.my-info{
-    min-height: 2600px;
-    overflow: hidden;
-    flex-shrink: 2;
-}
-
 
 .my-info__professionals{
     position: relative;
@@ -737,6 +731,63 @@ h1,h2,h3,h4,h5,h6,p,span,li {
     flex-wrap: 3;
     font-size: 1.3em;
     gap:20px;
+}
+
+
+/* Base styles for .my-info */
+.my-info{
+    min-height: 2600px;
+    overflow: hidden;
+    flex-shrink: 2;
+}
+
+/* Tablet and smaller desktop */
+@media(max-width: 1195px){
+    .my-info {
+        min-height: 3300px;
+    }
+}
+
+/* Large mobile/small tablet */
+@media(max-width: 858px){
+    .my-info{
+        min-height: 3500px;
+    }
+}
+
+/* Medium mobile */
+@media(max-width: 542px){
+    .my-info{
+        min-height: 4200px;
+    }
+}
+
+/* Small mobile */
+@media(max-width: 402px){
+    .my-info{
+        min-height: 4500px;
+    }
+}
+
+/* Extra small mobile */
+@media(max-width: 347px){
+    .my-info{
+        min-height: 4800px;
+    }
+}
+
+/* Very small screens */
+@media(max-width: 300px){
+    .my-info{
+        min-height: 5200px;
+    }
+}
+
+/* Tiny screens */
+@media(max-width: 260px){
+    .my-info{
+        min-height: 5700px;
+    }
 }
 
 
@@ -1874,13 +1925,6 @@ h1,h2,h3,h4,h5,h6,p,span,li {
         left:-900px;
         top:350px;
     } 
-
-
-.my-info{
-    min-height: 3700px;
-    overflow: hidden;
-    flex-shrink: 2;
-}
 
 
 .my-info__ait4{
