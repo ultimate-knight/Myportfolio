@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <title>Portfolio website</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+        integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+        integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+</head>
+
+
+<body>
+    <section class="title flex color1">
+
+        <div class="containerer" id="containing">
+            <span class="static-text">I'm</span>
+            <span class="typing" id="typing-text"></span>
+        </div>
+
+        <script>
+            const texts = [
+                "Md Baqtiyaar Ali Maaz",
+                "Engineer",
+                "Programmer",
+                "Coder",
+                "Designer"
+            ];
+
+            let index = 0;
+            let charIndex = 0;
+            let currentText = "";
+            let isDeleting = false;
+            const typingSpeed = 120;
+            const eraseSpeed = 70;
+            const delayBetween = 1000; // Pause before erasing
+
+            const typingElement = document.getElementById("typing-text");
+
+            function type() {
+                currentText = texts[index];
+
+                if (!isDeleting && charIndex < currentText.length) {
+                    typingElement.textContent = currentText.substring(0, charIndex + 1);
+                    charIndex++;
+                    setTimeout(type, typingSpeed);
+                }
+                else if (isDeleting && charIndex > 0) {
+                    typingElement.textContent = currentText.substring(0, charIndex - 1);
+                    charIndex--;
+                    setTimeout(type, eraseSpeed);
+                }
+                else {
+                    if (!isDeleting) {
+                        isDeleting = true;
+                        setTimeout(type, delayBetween);
+                    } else {
+                        isDeleting = false;
+                        index = (index + 1) % texts.length; // Loop to next word
+                        setTimeout(type, typingSpeed);
+                    }
+                }
+            }
+
+            type();
+        </script>
+        <a href="https://www.linkedin.com/in/baqtiyar-ali-maaz/" target="_blank">
+            <i class="fa-brands fa-linkedin title__linkedin font-size color1"></i>
+        </a>
+
+        <a href="https://github.com/ultimate-knight/My-repository/tree/main/let's%20practice%20javascript"
+            target="_blank">
+            <i class="fa-brands fa-github title__github font-size color1"></i>
+        </a>
+        <!-- </section>  -->
+
+
+        <!-- <section class="logos"> -->
+        <a href="https://app.luminpdf.com/viewer/66ebfb517f76809d0a2da88e" target="_blank">
+            <button class="title__resume background-color3 color1"><span class="title__rembutton">Resume</span><i
+                    class="fa-solid fa-download title__download"></i></button>
+        </a>
+
+
+        <a href="#retails">
+            <button class="title__contact background-color3 color1"><span class="title__konekt">Contact
+                    us</span></button>
+        </a>
+
+        <a href="#intro">
+            <i class="fa-solid fa-angle-down  title__scroll background-color color2"></i>
+        </a>
+
+
+    </section>
+
+    <section class="intro flex2 color3 color1" id="intro">
+        <img src="https://i.imgur.com/81RV6T4.jpeg" alt="Description of the image" class="intro__image"><br><br>
+        <div class="position2">
+            <h2 id="intro__About-me" class="margin-top-0 align-self">About me</h2>
+            <p class="intro__paragraph align-self" id="intro__paragraph align-self">
+                I’m Md Baqtiyaar Ali Maaz, a dedicated Computer Science Engineer who graduated in<br>December
+                2023 from Deccan College of Engineering and Technology, affiliated with<br>Osmania University,
+                Hyderabad. With a solid foundation in software development, algorithms,<br>and problem-solving,I’m
+                passionate about applying my technical skills to real-world challenges.
+                <br><br>
+                Throughout my academic journey, I’ve worked on projects that have honed my expertise in<br>
+                programming, web development, and data structures. I’m particularly interested in areas like<br>
+                artificial intelligence, machine learning, and software engineering, and I enjoy staying up-to-date<br>
+                with the latest advancements in these fields. My goal is to build innovative solutions<br> that make a
+                meaningful impact.
+                <br><br>
+                I’m always eager to learn, grow, and collaborate with like-minded professionals in the tech<br>
+                industry, and I look forward to contributing my skills and knowledge to projects that<br> drive progress
+                and innovation.
+            </p><br><br><br>
+            <i class="fa-solid fa-gamepad intro__fontgame margin-bottom-0"></i>
+            <h4 class="intro__interest margin-bottom-0"><b><u>Interests</u>:</b></h4>
+            <p class="intro__interests margin-bottom-0">gaming, swimming, reading, outdoor-sports.</p>
+        </div>
+    </section>
+
+
+
+
+
+
+    <section class="my-info flex background-color color2">
+        <div class="position margonbottom">
+            <h4 class="my-info__education"><b><u>EDUCATION</u></b></h4><br>
+            <h3 class="my-info__educate">B.E. Computer Science</h3><br><br>
+            <p class="my-info__paragraph">2019-2023</p>
+            <p class="my-info__paragraph1">Deccan College of Engineering & Technology</p>
+            <p class="my-info__paragraph2">Affiliated to Osmania University</p>
+
+            <section class="my-info__projects">
+                <h4 class="my-info__project"><b><u>My Projects</u></b></h4>
+                <section class="my-info__project123">
+                    <h3 class="my-info__Machine">Project: Campaign Management System</h3>
+                    <ul class="preprocess">
+                        <li class="my-info__rist">Built a full-stack campaign system using Next.js 15 + Node.js/Express,
+enabling dynamic campaign creation and real-time reporting.</li>
+                        <li class="my-info__rist">Implemented background job processing using Bull + Redis to handle
+large CSV datasets efficiently (50k+ records).</li>
+<li class="my-info__rist">Developed 20+ REST APIs and optimized MongoDB queries, improving
+data retrieval performance by ~40%.</li>
+<li class="my-info__rist">data retrieval performance by ~40%.</li>
+<li class="my-info__rist">Delivered responsive dashboards using Recharts + Tailwind, reducing
+reporting load time by ~35%.</li>
+                    </ul>
+                    <span style="color: black;" class="gittihub">Github-link:</span>   <a href="https://github.com/ultimate-knight/Campaign-Management-Project">Campaign-Management-Project</a><br>
+                    <span class="my-info__reckon"><b>Technologies</b>: Next.js 15, React 19, Node.js, Express, MongoDB, Redis,
+Bull Queue, JWT Authentication, Tailwind CSS 4, Recharts, Axios,
+Formik/Yup.</span><br><br>
+
+
+
+
+                    <h3 class="my-info__food">Project: Habit Streak</h3>
+                    <p class="my-info__develop">
+                        A focused habit-tracking app implemented with the Next.js App Router and client components.
+                        Users can add prefilled habit templates (Exercise, Drink Water, Read, etc.), choose between time-based or quantity-based tracking, and interact with intuitive SVG progress circles (tap-to-increment for amounts and start/pause countdown timer for time). 
+                        Habits persist in the browser using localStorage, so the app is instant and works offline without a backend.
+                        <!-- Technologies: Python, NLTK, TensorFlow, Flask -->
+                    </p>
+                     <span style="color:black" class="deployed">Deployed Link:</span>  <a href="https://endearing-gumdrop-5f0af4.netlify.app/">Habit Streak</a><br>
+                    <span style="color: black;" class="gittihub">Github-link:</span>   <a href="https://github.com/ultimate-knight/Habit-Streak">Habit-Streak</a><br>
+                    <span class="my-info__t1"><b>Technologies</b>:Next.js,React,Tailwind CSS,lucide-react,JavaScript/Node,ESLint</span><br><br> 
+
+
+
+                    <h3 class="my-info__weather">Project: Weather app</h3>
+                    <p class="my-info__feather">
+                        Developed a real-time weather app by integrating with<br>
+                        OpenWeatherMap API & user’s current location as part of my web<br>
+                        frontend learning
+                    </p>
+                     <span style="color:black" class="deployed">Deployed Link:</span>  <a href="https://sage-llama-1fd188.netlify.app/">Weather app</a><br>
+                    <span style="color: black;" class="gittihub">Github-link:</span>   <a href="https://github.com/ultimate-knight/weather-app.git">Weather-App</a><br>
+                    <span class="my-info__t2"><b>Technologies</b>: JavaScript, HTML & CSS</span><br><br><br>
+
+                    <h3 class="my-info__currency">Project: Pipeline Studio-LLM Workflow Builder</h3>
+                    <p class="my-info__cebas">
+                       Pipeline Studio is a small, interactive drag-and-drop pipeline builder (frontend) paired with a lightweight pipeline parser API (backend). 
+                       It lets users visually compose node-based workflows (Inputs → LLMs → Text/Data → Outputs), then POST the graph to an API that validates whether the graph is a DAG and returns metadata (node/edge counts and DAG validity).
+                        
+                    </p>
+                   <span style="color:black" class="deployed">Deployed Link:</span>  <a href="https://pipeline-studio-llm-workflow-builde-nine.vercel.app/">Pipeline-Studio</a><br>
+                    <span style="color: black;" class="gittihub">Github-link:</span>   <a href="https://github.com/ultimate-knight/Pipeline-Studio-LLM-Workflow-Builder">Pipeline Studio-LLM Workflow Builder</a><br>
+                    <span class="my-info__t6"><b>Technologies</b>: React, React Flow (visual graph), zustand (state), Tailwind CSS (styling), Node.js,Python 3.10+, FastAPI, uvicorn, Pydantic (models)</span><br><br>
+
+
+                    <h3 class="my-info__fitness">Project: Fitness Tracker and Workout Planner using React</h3>
+                    <p class="my-info__react-fitness">
+                        Developed a React-based application to track fitness activities and generate
+                        personalized<br>workout plans
+                        based on user goals, preferences, and fitness levels. The app allows<br>users to log their
+                        dailyexercises,
+                        monitor progress, and get recommendations for<br>strength training, cardio, and flexibility
+                        exercises.
+                        Integrated a real-time dashboard with<br>interactive charts for visualizing workout stats and
+                        tracking
+                        progress.<br><br>
+
+                        Fetched and processed fitness-related data from public APIs, including workout routines<br>and
+                        exercise
+                        tutorials. Used React Hooks and Context API for managing state across<br>components.The app has
+                        a responsive
+                        design for saving user progress.<br><br>
+
+                        Utilized libraries such as React Router for navigation, Chart.js for rendering
+                        workout<br>statistics,and Axios
+                        for fetching data from APIs.
+                    </p>
+                    <span style="color:black" class="deployed">Deployed Link:</span>  <a href="https://fitness-app-using-react.vercel.app/">Fitness app</a><br>
+                    <span style="color: black;" class="gittihub">Github-link:</span>   <a href="https://github.com/ultimate-knight/Fitness-app-using-react.git">Fitness tracker and workout plan</a><br>
+                    <span class="my-info__t3"><b>Technologies</b>: React.js, JavaScript, Chart.js, Axios,
+                        Bootstrap</span><br><br>
+
+
+                    <h3 class="my-info__fullstack">Project: Restaurant Review Page - Full-Stack Application</h3>
+                    <p class="my-info__fullstack-tech">
+                        Developed a full-stack application for managing and viewing restaurant reviews.<br>
+
+                        1)Frontend: Built with React.js for dynamic UI, React Router for navigation<br>and
+                        Bootstrap.<br>
+                        2)Backend: Created RESTful APIs using Express.js and Node.js.<br>
+                        3)Database: Used PostgreSQL to store restaurant and review data.<br>
+
+                        Features include restaurant listings, detailed views, review submission<br>and user
+                        ratings.<br><br><br>
+                    </p>
+                     <span style="color: black;" class="gittihub">Github-link:</span>   <a href="https://github.com/ultimate-knight/Fullstack-using-pern.git">Fullstack project using pern</a><br>
+                    <span class="my-info__t4"><b>Technologies</b>: React.js, Express.js, Node.js, PostgreSQL, Axios,
+                        Bootstrap</span>
+
+
+                    <section class="my-info__professionals shrinker">
+                        <h2 class="my-info__skill"><u>Skills</u></h2>
+                        <h3 class="my-info__frontend"><u>Frontend-development</u></h3>
+
+
+                        <h4 class="my-info__html">html</h4>
+                        <section class="my-info__wit background-color1">
+                            <section class="my-info__wit1 color4"></section>
+                        </section><br><br>
+
+                        <h4 class="my-info__css">CSS</h4>
+                        <section class="my-info__bit background-color1">
+                            <section class="my-info__bit1 color4"></section>
+                        </section>
+
+
+                        <h4 class="my-info__javascript">JavaScript</h4>
+                        <section class="my-info__cit background-color1">
+                            <section class="my-info__cit1 color4"></section>
+                        </section><br><br>
+
+                        <h4 class="my-info__reactjs">React-js</h4>
+                        <section class="my-info__dit background-color1">
+                            <section class="my-info__dit1 color4"></section>
+                        </section><br><br>
+                    </section>
+                </section>
+
+
+                <section class="my-info__priffesional shrinker">
+                    <h3 class="my-info__backend"><u>Backend development</u></h3><br>
+                    <h4 class="my-info__python">Express</h4>
+                    <section class="my-info__ait background-color1">
+                        <section class="my-info__ait1 color4"></section>
+
+                        <h4 class="my-info__nodejs">nodejs</h4>
+                        <section class="my-info__ait2 background-color1">
+                            <section class="my-info__ait1 color4"></section>
+                        </section>
+
+                        <h4 class="my-info__mysql">Mongodb</h4>
+                        <section class="my-info__ait3 background-color1">
+                            <section class="my-info__ait1 color4"></section>
+                        </section>
+
+
+                        <h4 class="my-info__postgre">Postgre-sql</h4>
+                        <section class="my-info__ait4 background-color1">
+                            <section class="my-info__ait1 color4"></section>
+                        </section>
+                    </section>
+                </section>
+            </section>
+        </div>
+    </section>
+
+
+
+
+
+
+<!-- 
+    <section class="contacts background-color4 color1">
+        <section class="contacts__contact-us">
+            <i class="fa-regular fa-envelope contacts__envelope"></i>
+            <p class="contacts__touch">Get in touch</p>
+            <form action="mailto:maaz2607@gmail.com" method="post" enctype="text/plain">
+                <input type="text" class="contacts__txt background-color2" placeholder="Name"><br><br>
+                <input type="email" class="contacts__email background-color2" placeholder="Email"><br><br>
+                <textarea name="textarea" class="contacts__textarea background-color2"
+                    placeholder="Message"></textarea><br><br>
+                <button type="submit" class="contacts__msg color1 background-color3">send message</button>
+            </form>
+        </section>
+    </section>  -->
+
+
+
+
+    <section class="contact-details flex2 color1 background-color3" id="retails">
+        <i class="fa-brands fa-linkedin contact-details__call"></i>
+        <p class="contact-details__calls"><a href="https://www.linkedin.com/in/baqtiyar-ali-maaz/" class="linker">linkedin profile</a></p>
+        <i class="fa-regular fa-envelope contact-details__mail"></i>
+        <p class="contact-details__mails"><a href="maaz2607@gmail.com" class="linker">maaz2607@gmail.com</a></p>
+        <i class="fa-brands fa-github contact-details__git"></i>
+        <p class="contact-details__gits"><a href="https://github.com/ultimate-knight" class="linker">https://github.com/ultimate-knight</a></p>
+        <a href="#containing">
+            <i class="fa-solid fa-angle-up contact-details__arrow-down background-color color2"></i>
+        </a>
+    </section>
+
+
+
+
+
+
+
+
+</body>
+
+</html>
